@@ -1,4 +1,5 @@
-# 🏕 Scout-Vue – قالب Scout تبدیل شده به Vue / Scout Template Converted to Vue
+# 🏕️ Scout-Vue  
+نسخه بازنویسی شده قالب Scout با فریم‌ورک Vue.js
 
 [![Scout Screenshot](screenshot.png)](https://hosein-mahmoudi.github.io/scout-vue/)
 
